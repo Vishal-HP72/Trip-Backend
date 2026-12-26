@@ -1,0 +1,21 @@
+{
+  "name": "tripdynamic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "randon_data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vishal-HP72/Trip-Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vishal-HP72/Trip-Backend/issues"
+  },
+  "homepage": "https://github.com/Vishal-HP72/Trip-Backend#readme"
+}
